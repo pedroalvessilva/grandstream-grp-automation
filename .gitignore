@@ -1,0 +1,5 @@
+backups/
+migracao_*.csv
+alvos*.csv
+piloto*.csv
+__pycache__/
